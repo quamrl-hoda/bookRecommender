@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+requests
+python-dotenv
+
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-huggingface
+
+faiss-cpu
+matplotlib
+scikit-learn
+fpdf2
